@@ -1,5 +1,45 @@
 # Changelog
 
+## [0.5.6](https://github.com/home-operations/chaski/compare/0.5.5...0.5.6) (2026-12-19)
+
+
+### Features
+
+* **release:** publish a signed packslip with each release ([#269](https://github.com/home-operations/chaski/issues/269)) ([6136360](https://github.com/home-operations/chaski/commit/6136360ac10d901f890e0aa5b9dbcbec064f3792))
+
+
+### Miscellaneous Chores
+
+* **container:** update image mirror.gcr.io/curlimages/curl (8.23.0 → 8.24.0) ([#279](https://github.com/home-operations/chaski/issues/279)) ([d375b66](https://github.com/home-operations/chaski/commit/d375b6620ae304b771e220003fa72a1ac2d5365b))
+* **github-action:** update action docker/github-builder (v1.21.0 → v1.22.0) ([#295](https://github.com/home-operations/chaski/issues/295)) ([47bea14](https://github.com/home-operations/chaski/commit/47bea140d76c76b500a4cadf159b084cf3870d23))
+* **github-action:** update action googleapis/release-please-action (v5.0.0 → v5.0.2) ([#283](https://github.com/home-operations/chaski/issues/283)) ([423e3a2](https://github.com/home-operations/chaski/commit/423e3a223f063e64bce039c7fd38e5de7709b177))
+* **github-action:** update action googleapis/release-please-action (v5.0.2 → v5.0.3) ([#289](https://github.com/home-operations/chaski/issues/289)) ([f8926e1](https://github.com/home-operations/chaski/commit/f8926e1490ce687c966cf3ed2dd3e31f2c636980))
+* **github-action:** update action jdx/mise-action (v5.3.0 → v5.4.0) ([#270](https://github.com/home-operations/chaski/issues/270)) ([512890a](https://github.com/home-operations/chaski/commit/512890a17e673cef41d500c26f7abd7b97f555f6))
+* **github-action:** update action jdx/mise-action (v5.6.0 → v5.6.1) ([#288](https://github.com/home-operations/chaski/issues/288)) ([10578ab](https://github.com/home-operations/chaski/commit/10578ab70f616da415a0e6c080d850a1552a06ea))
+* **github-action:** update action jdx/mise-action (v5.6.1 → v5.6.2) ([#294](https://github.com/home-operations/chaski/issues/294)) ([7eaf1cd](https://github.com/home-operations/chaski/commit/7eaf1cdf830b9e45dbf4d406894c88e6530f0d58))
+* **github-action:** update action jdx/packslip (v1.11.5 → v1.11.6) ([#272](https://github.com/home-operations/chaski/issues/272)) ([c39d3d6](https://github.com/home-operations/chaski/commit/c39d3d63384f57f73f1f6fefd8b1a3410d25217f))
+* **github-action:** update action jdx/packslip (v1.12.0 → v1.12.1) ([#292](https://github.com/home-operations/chaski/issues/292)) ([98f9e00](https://github.com/home-operations/chaski/commit/98f9e00503e795aa6c663126fb3e9c6d1ba9f39e))
+* **github-action:** update github-actions ([#275](https://github.com/home-operations/chaski/issues/275)) ([4bdf873](https://github.com/home-operations/chaski/commit/4bdf87378776f54f438e243afa1f0ec37f64529a))
+* **github-action:** update github-actions ([#281](https://github.com/home-operations/chaski/issues/281)) ([bb0b394](https://github.com/home-operations/chaski/commit/bb0b394cc4335723b67119d0137dadb3ba77802a))
+* **go:** update module cel.dev/cel-go (v0.33.4 → v0.33.5) ([#287](https://github.com/home-operations/chaski/issues/287)) ([d959c25](https://github.com/home-operations/chaski/commit/d959c259275de819ea0bc2acb9c28c46b2651948))
+* **mise:** update mise tools ([#282](https://github.com/home-operations/chaski/issues/282)) ([67c69bf](https://github.com/home-operations/chaski/commit/67c69bfe7d211d4da356e398b850c341c2a26de0))
+* **mise:** update tool aqua:dadav/helm-schema (0.24.0 → 0.25.0) ([#293](https://github.com/home-operations/chaski/issues/293)) ([be129cc](https://github.com/home-operations/chaski/commit/be129cc8e43e8fd3e92fa36869a1a8003e0d8e85))
+* **mise:** update tool cosign (3.1.5 → 3.1.6) ([#266](https://github.com/home-operations/chaski/issues/266)) ([f54d2fd](https://github.com/home-operations/chaski/commit/f54d2fd8cce6f4a8b6b1990cf957bc2ef293452c))
+* **mise:** update tool github:oxc-project/oxc (0.80.0 → 0.81.0) ([#271](https://github.com/home-operations/chaski/issues/271)) ([81d8950](https://github.com/home-operations/chaski/commit/81d89509c491877c2890d85e3cf97b2e872f0f81))
+* **mise:** update tool github:oxc-project/oxc (0.81.0 → 0.82.0) ([#280](https://github.com/home-operations/chaski/issues/280)) ([cde1fad](https://github.com/home-operations/chaski/commit/cde1fadddf2c684605edbf57bfdb38039b6a39e0))
+* **mise:** update tool github:oxc-project/oxc (0.82.0 → 0.83.0) ([#291](https://github.com/home-operations/chaski/issues/291)) ([3e7ec86](https://github.com/home-operations/chaski/commit/3e7ec86e314750ce9a9c86c94b784b3023171831))
+* **mise:** update tool go (1.27.4 → 1.27.5) ([#284](https://github.com/home-operations/chaski/issues/284)) ([4d5d328](https://github.com/home-operations/chaski/commit/4d5d328acaacfb3d12324869b3919740b41f402b))
+* **mise:** update tool golangci-lint (2.15.0 → 2.16.0) ([#285](https://github.com/home-operations/chaski/issues/285)) ([2d7bd98](https://github.com/home-operations/chaski/commit/2d7bd985341a5e798e397c4337563e43ef3ac97b))
+* **mise:** update tool helm (4.3.2 → 4.3.3) ([#278](https://github.com/home-operations/chaski/issues/278)) ([77ffb6f](https://github.com/home-operations/chaski/commit/77ffb6f1ebfc65c30c0e11c79367bd9ee3406b14))
+* **mise:** update tool helm-docs (1.14.2 → 1.15.0) ([#273](https://github.com/home-operations/chaski/issues/273)) ([e9d66dd](https://github.com/home-operations/chaski/commit/e9d66ddde9575097b4f6f40dfdf74ec19baf00f2))
+* **mise:** update tool helm-docs (1.15.0 → 1.15.1) ([#274](https://github.com/home-operations/chaski/issues/274)) ([ffc63bd](https://github.com/home-operations/chaski/commit/ffc63bd69fff3e5afb0b3851f009217802b2758d))
+* **mise:** update tool helm-docs (1.15.1 → 1.16.0) ([#296](https://github.com/home-operations/chaski/issues/296)) ([cd4eb08](https://github.com/home-operations/chaski/commit/cd4eb087fb7e33602eb4246868e381fb54622d19))
+* **mise:** update tool lefthook (2.2.3 → 2.2.4) ([#268](https://github.com/home-operations/chaski/issues/268)) ([26ee67c](https://github.com/home-operations/chaski/commit/26ee67c9d687e439e3ccd28a5f540527de4ddee2))
+* **mise:** update tool lefthook (2.2.4 → 2.3.0) ([#276](https://github.com/home-operations/chaski/issues/276)) ([edfbd45](https://github.com/home-operations/chaski/commit/edfbd456d6abb63e64e600a859c2335ba3c3ebeb))
+* **mise:** update tool lefthook (2.3.0 → 2.3.1) ([#277](https://github.com/home-operations/chaski/issues/277)) ([d423e4f](https://github.com/home-operations/chaski/commit/d423e4f9e40bc177310640abc829184c4394ded5))
+* **mise:** update tool lefthook (2.3.2 → 2.3.3) ([#290](https://github.com/home-operations/chaski/issues/290)) ([6ce319d](https://github.com/home-operations/chaski/commit/6ce319d5d085edf4ad4acee8a8116981c3f9a5c8))
+* **mise:** update tool yq (4.54.3 → 4.55.1) ([#286](https://github.com/home-operations/chaski/issues/286)) ([0fb730a](https://github.com/home-operations/chaski/commit/0fb730a34c3162af1ea126d12f1a6eba8a4fcda4))
+
 ## [0.5.5](https://github.com/home-operations/chaski/compare/0.5.4...0.5.5) (2026-11-27)
 
 
